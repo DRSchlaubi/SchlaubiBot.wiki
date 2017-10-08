@@ -1,5 +1,5 @@
 ## Requirements
-1. MySQL Database [https://db4free.net/](https://db4free.net/)
+1. MySQL Database [https://db4free.net/](https://db4free.net/) .SQL file [https://schlb.pw/2wFJxGo](https://schlb.pw/2wFJxGo)
 2. Discord Bot [https://discordapp.com/developers/applications/me/create](https://discordapp.com/developers/applications/me/create)
 3. Bitly api key (If you want to use the `::short` coammand) [https://support.bitly.com/hc/en-us/articles/231140388-How-do-I-find-my-API-key-](https://support.bitly.com/hc/en-us/articles/231140388-How-do-I-find-my-API-key-) 
 4. Giphy API Key (If you want to use the `::gif`command) [https://developers.giphy.com/dashboard/?create=true](https://developers.giphy.com/dashboard/?create=true)
