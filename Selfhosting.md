@@ -6,7 +6,7 @@
 
 ## Installation
 1. Step 1
-Download the latest version of the Bot [https://ci.schlb.pw/job/SchlaubiBot/job/SchlaubiBot/lastSuccessfulBuild/artifact/target/SchlaubiBot-1.0-SNAPSHOT.jar](https://ci.schlb.pw/job/SchlaubiBot/job/SchlaubiBot/lastSuccessfulBuild/artifact/target/SchlaubiBot-1.0-SNAPSHOT.jar)
+Download the latest version of the Bot [https://ci.schlb.pw/job/SchlaubiBot/lastSuccessfulBuild/artifact/target/SchlaubiBot-1.0-SNAPSHOT.jar](https://ci.schlb.pw/job/SchlaubiBot/lastSuccessfulBuild/artifact/target/SchlaubiBot-1.0-SNAPSHOT.jar)
 2. Step 2
 Create a file called start.bat or start.sh and type in `java -jar SchlaubiBot-1.0-SNAPSHOT.jar`
 3. Step 3 Open the file an follow the Setup
